@@ -122,7 +122,7 @@ git clone https://github.com/yourusername/RFID-Based-Access-Control-System.git
 
 ## 👨‍💻 Author
 
-**Abinesh R**
+**Deepak S**
 
 - Electronics and Communication Engineering
 - Passionate about Embedded Systems and IoT
